@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zorco - Order Delicious Food Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🍕 Zorco</div>
+            <div class="nav-links">
+                <a href="#menu">Menu</a>
+                <a href="#cart" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Order Your Favorite Food</h1>
+        <p>Pizza, Burgers, Momos & More - Delivered Hot!</p>
+        <button onclick="document.getElementById('menu').scrollIntoView()">Order Now</button>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+        <div id="menu-items" class="menu-grid">
+           
+        </div>
+    </section>
+
+   
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0</span></strong>
+            </div>
+            <form id="order-form">
+                <input type="text" id="customer-name" placeholder="Your Name" required>
+                <input type="text" id="customer-address" placeholder="Delivery Address" required>
+                <input type="email" id="customer-email" placeholder="Email" required>
+                <button type="submit">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Zorco. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
